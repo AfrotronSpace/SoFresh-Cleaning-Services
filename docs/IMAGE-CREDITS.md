@@ -17,3 +17,26 @@ Stock photography from [Pexels](https://www.pexels.com), used under the Pexels l
 | `service-oven.jpg` | Max Vakhtbovych | https://www.pexels.com/photo/close-up-of-built-in-ovens-in-a-contemporary-kitchen-8082207/ |
 | `service-carpet.jpg` | Max Vakhtbovych | https://www.pexels.com/photo/bedside-tables-and-ottoman-bench-in-classy-bedroom-7534540/ |
 | `service-regular.jpg` | Stanislav Kondratiev | https://www.pexels.com/photo/interior-of-a-living-room-7836571/ |
+
+## Ad landing pages (`landing/`)
+
+Added 16 Dec 2026 for `/restoration-deep-clean` and `/after-builders-clean`. Resized to 640×480 (tiles) and 1600×1100 (hero halves). The restoration hero reuses `hero-kitchen.jpg`.
+
+| File | Photographer | Source |
+|---|---|---|
+| `landing/rdc-window.jpg` | Alexandr Kozlenko | https://www.pexels.com/photo/a-potted-plant-on-a-window-sill-9315332/ |
+| `landing/rdc-taps.jpg` | Zulfugar Karimov | https://www.pexels.com/photo/chrome-faucet-against-marble-background-34295404/ |
+| `landing/rdc-oven.jpg` | Max Vakhtbovych | https://www.pexels.com/photo/contemporary-kitchen-design-7598126/ |
+| `landing/rdc-doors.jpg` | H&CO | https://www.pexels.com/photo/close-up-photo-of-door-handle-3276079/ |
+| `landing/rdc-grout.jpg` | kaboompics | https://www.pexels.com/photo/bathroom-with-white-tiles-4194867/ |
+| `landing/rdc-skirting.jpg` | Lisa Anna | https://www.pexels.com/photo/parquet-in-a-minimalist-apartment-19866428/ |
+| `landing/abc-windows.jpg` | Srattha Nualsate | https://www.pexels.com/photo/white-window-blinds-on-white-wall-13005096/ |
+| `landing/abc-skirting.jpg` | Gustavo Galeano Maz | https://www.pexels.com/photo/an-empty-room-9826455/ |
+| `landing/abc-floors.jpg` | La Miko | https://www.pexels.com/photo/cleaning-supplies-3616735/ |
+| `landing/abc-paint.jpg` | La Miko | https://www.pexels.com/photo/unfinished-painted-wall-3616762/ |
+| `landing/abc-kitchen.jpg` | Max Vakhtbovych | https://www.pexels.com/photo/white-kitchen-furniture-and-modern-appliances-in-apartment-7535073/ |
+| `landing/abc-taps.jpg` | Zulfugar Karimov | https://www.pexels.com/photo/modern-chrome-kitchen-faucet-with-running-water-34295401/ |
+| `landing/abc-tiles.jpg` | Max Vakhtbovych | https://www.pexels.com/photo/stylish-bathroom-interior-in-white-and-black-colors-7031575/ |
+| `landing/abc-switches.jpg` | Castorly Stock | https://www.pexels.com/photo/white-light-switch-on-white-painted-wall-3650908/ |
+| `landing/abc-hero-before.jpg` | Valentin Ivantsov | https://www.pexels.com/photo/modern-interior-kitchen-under-renovation-36035073/ |
+| `landing/abc-hero-after.jpg` | Curtis Adams | https://www.pexels.com/photo/photo-of-kitchen-with-appliances-4030055/ |

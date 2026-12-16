@@ -44,7 +44,7 @@ function medallion(service: ServiceRow | null, priceNote?: string) {
   if (service?.price && service.priceMode !== "QUOTE_ONLY") {
     const figure = formatMoney(service.price.toString()) ?? "";
     if (service.priceMode === "PER_HOUR") return { kicker: "Only", figure, note: "per hour", priced: true };
-    if (service.priceMode === "FROM") return { kicker: "From", figure, note: priceNote, priced: true };
+    if (service.priceMode === "FROM") return { kicker: "From", figure: `${figure}+`, note: priceNote, priced: true };
     return { kicker: "Fixed", figure, note: priceNote, priced: true };
   }
   return {

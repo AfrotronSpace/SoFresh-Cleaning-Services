@@ -51,9 +51,10 @@ asking. Breaking one is a business problem, not a style problem.
    integrations degrade to a `MessageLog` row with status `SKIPPED`. Never let
    a missing credential break a booking.
 
-6. **The only price on the public site is £25 per hour for Commercial & Office
-   Cleaning.** Client decision, 10 Oct 2026; Mabel sets every other price herself in
-   Admin → Services. Never write a price into code, copy, seed text or SEO text — a
+6. **The only prices on the public site are £25 per hour for Commercial & Office
+   Cleaning (10 Oct 2026) and "From £350" for Restoration Deep Clean and
+   After-Builders Cleaning (16 Dec 2026).** Client decisions; Mabel sets every other
+   price herself in Admin → Services. Never write a price into code, copy, seed text or SEO text — a
    price appears only because a `Service` row carries one (`BUSINESS-RULES.md`).
 
 ## Design rules

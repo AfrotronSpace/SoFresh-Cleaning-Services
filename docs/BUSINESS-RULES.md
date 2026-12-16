@@ -50,8 +50,10 @@ End-of-Tenancy Cleaning, Commercial / Office Cleaning.
 
 | Service | Price | Source |
 |---|---|---|
-| Commercial & Office Cleaning | **£25 per hour** — the only price shown on the public site | Client decision, 10 Oct 2026 |
-| Everything else, including Restoration Deep Clean and Selective Regular Domestic Cleaning (Colchester only, minimum booking, limited availability) | quote only; Mabel sets any other price herself in Admin → Services | Client decision, 10 Oct 2026 (supersedes S8 "from £350" and S9 "£25/hour domestic") |
+| Commercial & Office Cleaning | **£25 per hour** | Client decision, 10 Oct 2026 |
+| Restoration Deep Clean | **From £350** (also on the `/restoration-deep-clean` ad page) | Client decision, 16 Dec 2026 |
+| After-Builders Cleaning | **From £350**, depending on size & condition (also on the `/after-builders-clean` ad page) | Client decision, 16 Dec 2026 |
+| Everything else, including Selective Regular Domestic Cleaning (Colchester only, minimum booking, limited availability) | quote only; Mabel sets any other price herself in Admin → Services | Client decision, 10 Oct 2026 (supersedes S8 "from £350" and S9 "£25/hour domestic") |
 
 **Pricing rule.** Do not write a price into code, seed text, FAQ copy or SEO
 text. A price shows on the site only because a `Service` row has one
@@ -161,7 +163,7 @@ Where the samples conflicted with an existing rule, the rule won:
 
 | Sample showed | What the page does | Why |
 |---|---|---|
-| "From £350+" medallion | Reads `Service.priceMode` + `price`; shows "Free quote" when quote-only | Pricing rule (10 Oct 2026). Setting "From £350" in Admin → Services makes it appear — no deploy |
+| "From £350+" medallion | Reads `Service.priceMode` + `price`; both services are "From £350" since 16 Dec 2026 (migration `20261216120000_landing_page_from_prices`). Shows "Quote" if set back to quote-only | Pricing rule. Changeable in Admin → Services — no deploy |
 | Two written testimonials | Up to two APPROVED reviews from the database, or none | Reviews rule — no invented review text |
 | "+44 7XXX XXXXXX" | `SiteSetting.phone` | Contact |
 | Oven deep clean as a standard detail | Tagged "Add-on" | Restoration scope lists the oven as an extra |

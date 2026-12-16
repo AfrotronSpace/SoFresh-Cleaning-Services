@@ -54,7 +54,8 @@ On major cleans we dedicate the day to your property alone rather than fitting s
 Depending on the property, the scope can include intensive kitchen and bathroom cleaning; degreasing and descaling; doors, frames, handles and banisters; skirting boards; switches, sockets and high-touch points; internal windows, frames and sills; cupboard and drawer exteriors; detailed appliance cleaning where included; extractor hoods and filters; removal of cobwebs and built-up dust; vacuuming and floor cleaning; targeted steam cleaning and sanitising where suitable; and the corners, edges and fittings most cleans never reach.
 
 The exact scope is agreed after we have seen photos, a short video or the property itself, so the time goes where your property genuinely needs it. Larger or heavily soiled jobs may need three to five cleaners for seven to ten hours or more.`,
-    priceMode: "QUOTE_ONLY",
+    priceMode: "FROM",
+    price: "350",
     negotiable: true,
     durationEstimate: "Half a day to a full day, sometimes longer",
     noticeHours: 48,
@@ -171,7 +172,8 @@ If you are the outgoing tenant, tell us the date the keys are due back and we wi
 We remove dust and debris from surfaces, frames, ledges, radiators, skirtings and fittings, clean paint and adhesive residue where it can be removed safely, clean internal glass, and vacuum and wash floors — then go back over the areas where dust has settled again.
 
 Because the workload depends entirely on how much dust was left behind and how well the site was protected, this service normally needs either detailed photos or an in-person assessment before we can give you a fixed price.`,
-    priceMode: "QUOTE_ONLY",
+    priceMode: "FROM",
+    price: "350",
     negotiable: false,
     durationEstimate: "A full day or more, depending on the site",
     noticeHours: 72,

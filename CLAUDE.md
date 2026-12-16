@@ -173,6 +173,9 @@ src/lib/gallery-data.ts     Gallery queries + row → render-ready object mappin
 src/lib/reviews.ts          Browser-safe review types, labels, publicName().
 src/lib/review-data.ts      Review queries. Only APPROVED rows are ever public.
 src/app/(site)/             Public pages.
+src/lib/landing-pages.ts    Copy for the two ad landing pages (/restoration-deep-clean,
+                            /after-builders-clean), rendered by components/site/ad-landing.tsx.
+                            noindex; price, scope, phone and reviews are read live.
 src/app/(auth)/             Sign in / sign up.
 src/app/dashboard/          Customer's own bookings.
 src/app/admin/              Business dashboard (9 sections, incl. Gallery and Reviews).

@@ -149,6 +149,29 @@ approves it. The only promise the site makes about moderation is that every
 review is read before it goes up — no turnaround time is stated, because the
 forms don't give one.
 
+## Ad landing pages
+
+`/restoration-deep-clean` and `/after-builders-clean` are where paid ads land.
+Their copy (headlines, "for you if…", "probably not for you if…", "ideal for",
+trust items) comes from two sample pages the client supplied on **16 Dec 2026**
+and lives in `src/lib/landing-pages.ts`. They are `noindex` so they never
+compete with `/services/…` in organic search.
+
+Where the samples conflicted with an existing rule, the rule won:
+
+| Sample showed | What the page does | Why |
+|---|---|---|
+| "From £350+" medallion | Reads `Service.priceMode` + `price`; shows "Free quote" when quote-only | Pricing rule (10 Oct 2026). Setting "From £350" in Admin → Services makes it appear — no deploy |
+| Two written testimonials | Up to two APPROVED reviews from the database, or none | Reviews rule — no invented review text |
+| "+44 7XXX XXXXXX" | `SiteSetting.phone` | Contact |
+| Oven deep clean as a standard detail | Tagged "Add-on" | Restoration scope lists the oven as an extra |
+| "Clears paint, plaster and adhesive residues" | "…residue, safely" | After-builders scope: "where it lifts safely" |
+
+Claims taken from the samples on the client's own say-so, with no other
+source in the forms: "hardworking, trustworthy team" and "trained &
+experienced team". "Fully insured" and "flexible scheduling including urgent
+cleans" trace to H (insurance) and S11/F3 (short notice with a call-out fee).
+
 ## SEO vocabulary — the client's customers' words, not industry terms
 
 K2, verbatim: deep clean · end of tenancy cleaning · end of tenancy cleaner ·

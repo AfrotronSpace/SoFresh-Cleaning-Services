@@ -47,6 +47,33 @@ export async function getApprovedReviews(opts: { page?: number; take?: number } 
   }
 }
 
+/**
+ * A few approved reviews for one service's landing page: reviews linked to a
+ * job for that service first, topped up with the best of the rest. Never
+ * invents anything — with no approved reviews this returns [].
+ */
+export async function getServiceReviews(serviceSlug: string, take = 2): Promise<PublicReview[]> {
+  try {
+    const matched = await prisma.testimonial.findMany({
+      where: { status: "APPROVED", job: { service: { slug: serviceSlug } } },
+      include: reviewJobInclude,
+      orderBy: publicOrder,
+      take,
+    });
+    if (matched.length >= take) return matched.map(toPublicReview);
+
+    const rest = await prisma.testimonial.findMany({
+      where: { status: "APPROVED", id: { notIn: matched.map((r) => r.id) } },
+      include: reviewJobInclude,
+      orderBy: publicOrder,
+      take: take - matched.length,
+    });
+    return [...matched, ...rest].map(toPublicReview);
+  } catch {
+    return [];
+  }
+}
+
 /** Every gallery job, drafts included, for the admin's "link to a job" picker. */
 export async function getJobOptions() {
   const jobs = await prisma.galleryJob.findMany({
